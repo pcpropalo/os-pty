@@ -14,6 +14,7 @@ position are configurable. Single file, no installation required.
 
 #### Run
 ```shell
+cd /tmp
 curl -O https://raw.githubusercontent.com/pcpropalo/os-pty/main/os-pty.py
 chmod +x os-pty.py
 ./os-pty.py -b -g 0.96 0.96 -p 30 30 -t 0
