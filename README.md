@@ -1,11 +1,11 @@
-## os-pty
+## os-pty.py — Wallpaper-mode terminal emulator
 
-os-pty is a minimal terminal — not a replacement for your everyday one.
-It can sit behind other windows; with translucency it blends into the
-desktop background, which is useful for keeping a long session visible
-without getting in the way. Only one instance runs at a time by default,
-the window is borderless and can split into two panes, and its size and
-position are configurable. Single file, no installation required.
+This is the simplest terminal emulator that was missing: it can be
+displayed directly on the desktop wallpaper, without any decorations,
+and with adjusted transparency, it becomes a visible part of it.
+It is designed to enhance the appearance of long-running background
+terminal sessions running full-screen on a separate desktop or monitor.
+Running in a single instance is allowed.
 
 > Status **Alpha** (v26.12). Interfaces and CLI flags may change.
 
